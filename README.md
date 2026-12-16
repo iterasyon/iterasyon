@@ -1,4 +1,5 @@
-[./iterasyonlab_x_header_1500x500]
+<img width="1500" height="500" alt="iterasyonlab_x_header_1500x500" src="https://github.com/user-attachments/assets/8fa0197b-3599-46f5-8be3-6712ab5f29dd" />
+
 
 ### Merhaba 👋
 
