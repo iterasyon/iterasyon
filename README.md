@@ -1,4 +1,4 @@
-[./iterasyonlab_x_header_1500x500.png]
+[./iterasyonlab_x_header_1500x500]
 
 ### Merhaba 👋
 
