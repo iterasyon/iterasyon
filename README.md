@@ -1,16 +1,14 @@
-## Hi there 👋
+[./iterasyonlab_x_header_1500x500.png]
 
-<!--
-**iterasyon/iterasyon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Merhaba 👋
 
-Here are some ideas to get you started:
+**İterasyon Lab**, yapay zeka araçlarını, açık kaynak projeleri ve yerel üretim akışlarını bizzat deneyip sonuçlarını sade şekilde paylaştığım açık not defteri.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Burada neler bulacaksın?**
+- Yerel makinede çalışan açık kaynak AI araçları için kurulum ve test notları
+- Deneme sürecinde karşılaşılan gerçek hatalar ve çözümleri
+- Küçük otomasyonlar, betikler ve tekrar üretilebilir iş akışları
+
+**Bağlantılar**
+- YouTube: [youtube.com/@iterasyonlab](https://youtube.com/@iterasyonlab)
+- X: [x.com/iterasyonlab](https://x.com/iterasyonlab)
